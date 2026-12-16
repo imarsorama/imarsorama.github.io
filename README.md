@@ -4,10 +4,4 @@
 
 - **[SUMDROP](./sumdrop/)** — Tetris gravity + Number Sums. Stack digits, erase to hit row/column targets, clear lines.
 - **[OmniTennis](https://imarsorama.github.io/omnitennis/)** — free tennis courts across Zagreb clubs (Mladost, Maksimir, Zagi, Građanski, Prince) on one timeline, refreshed every 15 minutes.
-
-## PROLOGUE
-
-Two households, both alike in dignity,<br>
-In fair Verona, where we lay our scene,<br>
-From ancient grudge break to new mutiny,<br>
-Where civil blood makes civil hands unclean.<br>
+- **[Study Hub](./study-hub/)** — a gateway to every published study app, organized by subject: biology and history.
