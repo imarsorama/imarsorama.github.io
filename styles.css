@@ -1,0 +1,335 @@
+:root {
+  --paper: #fbf5ea;
+  --sky: #f1debb; /* matches the top edge of the hero illustration */
+  --card: #fffdf8;
+  --ink: #2e1a2b;
+  --ink-soft: #6a5562;
+  --terracotta: #b5432b;
+  --teal: #1d6b70;
+  --plum: #5a3d8c;
+  --gold: #e0a13a;
+  --line: rgba(46, 26, 43, 0.12);
+  --radius: 28px;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-script: "IM Fell English", "Iowan Old Style", Palatino, Georgia, serif;
+  font-synthesis: none;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 3px;
+}
+
+.wrap {
+  width: min(1160px, 100% - 32px);
+  margin-inline: auto;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  position: relative;
+  margin-top: 16px;
+  border-radius: var(--radius);
+  background: var(--sky);
+  overflow: hidden;
+  text-align: center;
+}
+
+.gh-link {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.6);
+  border: 1px solid var(--line);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.gh-link:hover {
+  background: var(--card);
+}
+
+.gh-link svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 1;
+  padding: clamp(68px, 6vw, 76px) 24px 0;
+}
+
+.eyebrow {
+  margin: 0 0 0.35em;
+  font-family: var(--font-script);
+  font-style: italic;
+  font-size: clamp(1.1rem, 2.1vw, 1.45rem);
+  color: var(--terracotta);
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.75rem, 9.5vw, 5.75rem);
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+
+.lede {
+  margin: 0.9em 0 0;
+  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  color: var(--ink-soft);
+}
+
+/*
+ * The top of the illustration is plain sky, so it is trimmed a little, faded
+ * into the panel colour and pulled up under the copy. That keeps the hero from
+ * filling the whole screen.
+ */
+.hero-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: 50% 100%;
+  margin-top: -5%;
+  /* Short fade: it must end above the tip of the Torre dei Lamberti. */
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 9%);
+  mask-image: linear-gradient(to bottom, transparent, #000 9%);
+}
+
+/* ---------- Tiles ---------- */
+
+main {
+  padding-bottom: clamp(48px, 7vw, 80px);
+}
+
+.section {
+  margin-top: clamp(44px, 5vw, 60px);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 0 0 28px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.75rem, 3.6vw, 2.375rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.section-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 24px;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--card);
+  overflow: hidden;
+  text-decoration: none;
+  box-shadow:
+    0 1px 2px rgba(46, 26, 43, 0.05),
+    0 14px 32px -20px rgba(46, 26, 43, 0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tile:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 1px 2px rgba(46, 26, 43, 0.05),
+    0 28px 44px -22px rgba(46, 26, 43, 0.45);
+}
+
+.tile-art {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--sky);
+}
+
+.tile-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.tile:hover .tile-art img {
+  transform: scale(1.04);
+}
+
+.tile-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 22px 26px 26px;
+}
+
+.tag {
+  padding: 3px 11px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tag-game {
+  background: rgba(29, 107, 112, 0.12);
+  color: var(--teal);
+}
+
+.tag-tool {
+  background: rgba(181, 67, 43, 0.12);
+  color: var(--terracotta);
+}
+
+.tag-study {
+  background: rgba(90, 61, 140, 0.12);
+  color: var(--plum);
+}
+
+.tile h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.75rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.tile p {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.tile-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 10px;
+  font-weight: 700;
+}
+
+.arrow {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--card);
+  line-height: 1;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.tile:hover .arrow {
+  background: var(--terracotta);
+  transform: translateX(4px);
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 600px) {
+  :root {
+    --radius: 22px;
+  }
+
+  /* Crop the panorama tighter so the landmarks stay readable on a phone. */
+  .hero-art {
+    aspect-ratio: 5 / 4;
+    object-position: 42% 100%;
+  }
+}
+
+/* ---------- Motion ---------- */
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy > * {
+    animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  .hero-copy > :nth-child(2) {
+    animation-delay: 0.08s;
+  }
+
+  .hero-copy > :nth-child(3) {
+    animation-delay: 0.16s;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile,
+  .tile-art img,
+  .arrow {
+    transition: none;
+  }
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>imarsorama</title>
+  <meta name="description" content="Small games and handy tools by imarsorama: SUMDROP, OmniTennis and Study Hub." />
+  <meta name="theme-color" content="#f1debb" />
+  <meta name="color-scheme" content="light" />
+  <meta property="og:title" content="imarsorama" />
+  <meta property="og:description" content="Small games and handy tools by imarsorama." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://imarsorama.github.io/" />
+  <meta property="og:image" content="https://imarsorama.github.io/assets/img/verona-hero.webp" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500..700&family=IM+Fell+English:ital@1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <a class="gh-link" href="https://github.com/imarsorama">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.22 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>
+        GitHub
+      </a>
+      <div class="hero-copy">
+        <p class="eyebrow">In fair Verona, where we lay our scene</p>
+        <h1>imarsorama</h1>
+        <p class="lede">Small games and handy tools.</p>
+      </div>
+      <img
+        class="hero-art"
+        src="assets/img/verona-hero.webp"
+        srcset="assets/img/verona-hero-720.webp 720w, assets/img/verona-hero.webp 1280w"
+        sizes="(max-width: 1192px) calc(100vw - 32px), 1160px"
+        width="1280"
+        height="720"
+        fetchpriority="high"
+        alt="Cartoon view of Verona at sunset: the Ponte Pietra crossing the Adige, the Arena, the Torre dei Lamberti and a castle on a hill of cypresses."
+      />
+    </header>
+
+    <main>
+      <section class="section" aria-labelledby="tools-title">
+        <h2 id="tools-title" class="section-title">Games &amp; tools</h2>
+
+        <div class="tiles">
+          <a class="tile" href="./sumdrop/">
+            <div class="tile-art">
+              <img src="assets/img/tile-sumdrop.webp" width="960" height="540" loading="lazy" alt="" />
+            </div>
+            <div class="tile-body">
+              <span class="tag tag-game">Game</span>
+              <h3>SUMDROP</h3>
+              <p>Tetris gravity + Number Sums. Stack digits, erase to hit row/column targets, clear lines.</p>
+              <span class="tile-cta">Play <span class="arrow" aria-hidden="true">&rarr;</span></span>
+            </div>
+          </a>
+
+          <a class="tile" href="https://imarsorama.github.io/omnitennis/">
+            <div class="tile-art">
+              <img src="assets/img/tile-omnitennis.webp" width="960" height="540" loading="lazy" alt="" />
+            </div>
+            <div class="tile-body">
+              <span class="tag tag-tool">Tool</span>
+              <h3>OmniTennis</h3>
+              <p>Free tennis courts across Zagreb clubs (Mladost, Maksimir, Zagi, Građanski, Prince) on one timeline, refreshed every 15 minutes.</p>
+              <span class="tile-cta">Open <span class="arrow" aria-hidden="true">&rarr;</span></span>
+            </div>
+          </a>
+
+          <a class="tile" href="./study-hub/">
+            <div class="tile-art">
+              <img src="assets/img/tile-studyhub.webp" width="960" height="540" loading="lazy" alt="" />
+            </div>
+            <div class="tile-body">
+              <span class="tag tag-study">Study</span>
+              <h3>Study Hub</h3>
+              <p>A gateway to every published study app, organized by subject: biology and history.</p>
+              <span class="tile-cta">Open <span class="arrow" aria-hidden="true">&rarr;</span></span>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
